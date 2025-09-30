@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, EVENTO 2
+https://broadcasthub.click/hls/kNChJ1NxVGy/index.m3u8?st=MURLmvQg4ZgooEIlwDIqfg&e=1759096445
+#EXTINF:-1, EVENTO 3
+https://lb5.strmd.top/secure/fyGyVqAPctoSpzpJUcugRWhlriRwUesQ/alpha/stream/panama-u20-vs-ukraine-u20/2/playlist.m3u8
+#EXTINF:-1, EVENTO 4
+https://s-b2.peulleieo.net/kirill/jete3idaxux0yi6on04u/i397LGiSfBr1A1AFFHjk9A/1759268893/84d0f844475bef3fe68450ce925d2578/manifest.ts
